@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Travessia Ilha das Couves: dúvidas (prévia não oficial)</title>
+<meta name="description" content="Prévia de demonstração, não oficial.">
+<style>
+:root{--ink:#0b2b33;--mut:#4c6a71;--bg:#f3f8f8;--card:#fff;--line:#d3e3e4;--sea:#08707a;--deep:#063f49;--sun:#ffc53d;--note:#fff4d6;--wa:#0f7a3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:88px}
+a{color:var(--sea)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.aviso{background:var(--ink);color:#fff;text-align:center;font-size:13px;padding:8px 16px}
+header{background:var(--deep) center/cover;color:#fff;padding:18px 16px 26px;position:relative}
+header:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(3,40,47,.62),rgba(3,40,47,.86))}
+.in{max-width:680px;margin:auto;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+.lang{display:flex;gap:4px}
+.lang button{background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:8px;min-width:44px;min-height:44px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
+h1{font-size:clamp(27px,7vw,40px);line-height:1.12;margin:34px 0 8px;letter-spacing:-.02em;text-wrap:balance}
+header p{margin:0;max-width:46ch;color:#e3f1f1}
+main{max-width:680px;margin:auto;padding:18px 16px}
+.lista{display:grid;gap:8px}
+.lista a{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none;font-weight:600;display:flex;justify-content:space-between;gap:12px;min-height:52px;align-items:center}
+.lista a:after{content:"›";color:var(--sea);font-size:22px;line-height:1}
+.lista a:hover{border-color:var(--sea)}
+article h2{font-size:26px;line-height:1.2;margin:14px 0 10px;text-wrap:balance}
+article ul{padding-left:20px}article li{margin:8px 0}
+.volta{display:inline-flex;align-items:center;min-height:44px}
+.falta{background:var(--note);border:1px dashed #b98500;border-radius:10px;padding:10px 14px;margin:14px 0;font-size:15px}
+.botao{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border-radius:12px;border:0;font:600 16px system-ui,sans-serif;text-decoration:none;cursor:pointer;background:var(--sea);color:#fff}
+.barra{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 16px}
+.barra a{background:var(--wa);width:100%;max-width:648px;margin:auto;display:flex}
+.eq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:8px 0;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.eq b{flex:1 1 200px}
+footer{max-width:680px;margin:24px auto 0;padding:0 16px 20px;font-size:14px;color:var(--mut)}
+.lista{grid-template-columns:1fr 1fr;gap:10px}
+.lista a{flex-direction:column;align-items:flex-start;justify-content:space-between;min-height:104px;padding:14px;line-height:1.25}
+.lista a:after{content:none}
+.lista span{font-size:30px;line-height:1}
+.vid{display:flex;gap:14px;align-items:center;background:var(--note);border:1px dashed #b98500;border-radius:14px;padding:16px;margin:0 0 14px}
+.vid i{flex:none;width:52px;height:52px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font-style:normal;font-size:20px;padding-left:3px}
+.vid b{display:block}
+.tl{display:grid;gap:10px}
+.tl div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:center}
+.tl span{font-size:32px;grid-row:span 2}
+.tl b{font-size:24px;line-height:1.15;letter-spacing:-.01em}
+.tl small{font-size:16px;color:var(--mut)}
+details{margin:16px 0}summary{min-height:44px;display:flex;align-items:center;color:var(--sea);font-weight:600;cursor:pointer}
+.barra[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="aviso" id="aviso"></div>
+<header id="cab"><div class="in">
+  <div class="top"><span>Picinguaba · Ubatuba</span><div class="lang" role="group" aria-label="Idioma / Language">
+    <button data-l="pt">PT</button><button data-l="en">EN</button><button data-l="es">ES</button></div></div>
+  <h1 id="tit"></h1><p id="sub"></p></div></header>
+<main id="m" tabindex="-1"></main>
+<footer id="pe"></footer>
+<div class="barra" id="barra"><a class="botao" id="wa" target="_blank" rel="noopener"></a></div>
+<script>
+// Foto carregada do próprio site da travessia (nada foi copiado).
+document.getElementById('cab').style.backgroundImage="url('https://ilhadascouves.eco.br/c/uploads/imagens/ilustrativas/ilha-das-couves-ubatuba-sp-180921-094.jpg')";
+const FONE='5512982956112';
+const CON='https://ilhadascouves.eco.br/contrato/', SITE='https://ilhadascouves.eco.br/';
+const MAPA='https://www.google.com/maps/search/?api=1&query=Vila+de+Picinguaba+Ubatuba+SP';
+const U={
+pt:{aviso:'Prévia de demonstração — não oficial. Informações do site da travessia, lidas em 29/11/2026.',tit:'Travessia para a Ilha das Couves',sub:'Escolha sua dúvida. Se preferir, fale direto com a equipe.',volta:'‹ Ver todas as dúvidas',wa:'Falar com a equipe no WhatsApp',oi:'Olá! Tenho uma dúvida sobre a travessia: ',falta:'A equipe preenche: ',pe:'Atendimento informado no site: 10h às 20h. Vale sempre o que a equipe confirmar no WhatsApp.',fonte:'Fonte: site da travessia',equipe:'Para quem atende',eqsub:'O cliente perguntou? Copie a resposta certa e cole no WhatsApp.',copia:'Copiar mensagem',ok:'Copiado!',msg:'Separei a resposta aqui pra você: '},
+en:{aviso:'Demo preview — not official. Information from the crossing website, read on 29 Nov 2026.',tit:'Boat crossing to Ilha das Couves',sub:'Pick your question. If you prefer, talk to the team.',volta:'‹ All questions',wa:'Message the team on WhatsApp',oi:'Hello! I have a question about the crossing: ',falta:'To be filled in by the team: ',pe:'Service hours listed on the website: 10am to 8pm. Whatever the team confirms on WhatsApp always prevails.',fonte:'Source: crossing website',equipe:'For the team',eqsub:'Copy the right answer and paste it on WhatsApp.',copia:'Copy message',ok:'Copied!',msg:'Here is the answer for you: '},
+es:{aviso:'Vista previa de demostración — no oficial. Información del sitio de la travesía, leída el 29/11/2026.',tit:'Travesía a Ilha das Couves',sub:'Elige tu duda. Si prefieres, habla con el equipo.',volta:'‹ Ver todas las dudas',wa:'Hablar con el equipo por WhatsApp',oi:'¡Hola! Tengo una duda sobre la travesía: ',falta:'El equipo completa: ',pe:'Horario indicado en el sitio: 10h a 20h. Siempre vale lo que el equipo confirme por WhatsApp.',fonte:'Fuente: sitio de la travesía',equipe:'Para quien atiende',eqsub:'Copia la respuesta correcta y pégala en WhatsApp.',copia:'Copiar mensaje',ok:'¡Copiado!',msg:'Aquí tienes la respuesta: '}};
+// id:{idioma:[pergunta,[respostas],o que falta preencher]}
+const D={
+pagamento:{pt:['O que pago agora e o que pago no dia?',['<b>Para reservar:</b> sinal de R$ 20 por pessoa, por Pix, transferência ou depósito.','<b>No dia:</b> o restante no Ponto Único, em dinheiro ou cartão. No local, Pix não é aceito.','<b>Valor informado:</b> R$ 100/105 por pessoa (dinheiro/cartão). Até 2 anos, cadeirantes e autistas (até 15 anos) são cortesia.'],'confirmar qual valor vale para cada forma de pagamento.'],
+en:['What do I pay now and on the day?',['<b>To book:</b> R$ 20 deposit per person, by Pix, bank transfer or deposit.','<b>On the day:</b> the rest at the “Ponto Único” (check-in point), in cash or by card. Pix is not accepted there.','<b>Listed price:</b> R$ 100/105 per person (cash/card). Children up to 2, and wheelchair users and autistic visitors (up to 15) go free.'],'which price applies to each payment method.'],
+es:['¿Qué pago ahora y qué pago ese día?',['<b>Para reservar:</b> seña de R$ 20 por persona, por Pix, transferencia o depósito.','<b>Ese día:</b> el resto en el “Ponto Único”, en efectivo o tarjeta. Allí no se acepta Pix.','<b>Valor indicado:</b> R$ 100/105 por persona (efectivo/tarjeta). Hasta 2 años, y personas en silla de ruedas y autistas (hasta 15 años) no pagan.'],'qué valor corresponde a cada forma de pago.']},
+confianca:{pt:['Como sei que é seguro reservar?',['O site é mantido pela agência Amonati Turismo, CNPJ 40.927.222/0001-79, que informa ter cadastro no Ministério do Turismo e orienta a consultar esse CNPJ no site do MTur.','Há um <a href="'+CON+'" target="_blank" rel="noopener">contrato publicado</a> para ler antes de pagar.','A travessia é feita por barqueiros de Picinguaba, em sistema de rodízio.'],'nome e foto de quem atende, e link para avaliações reais de visitantes.'],
+en:['How do I know it is safe to book?',['The website is run by the agency Amonati Turismo, company ID (CNPJ) 40.927.222/0001-79. It states it is registered with Brazil’s Ministry of Tourism and invites you to check that number on the Ministry’s website.','There is a <a href="'+CON+'" target="_blank" rel="noopener">published contract</a> (in Portuguese) to read before paying.','Local boatmen from Picinguaba run the crossing in rotation.'],'name and photo of who answers you, and a link to real visitor reviews.'],
+es:['¿Cómo sé que es seguro reservar?',['El sitio lo mantiene la agencia Amonati Turismo, CNPJ 40.927.222/0001-79, que informa estar registrada en el Ministerio de Turismo de Brasil e invita a consultar ese número en el sitio del Ministerio.','Hay un <a href="'+CON+'" target="_blank" rel="noopener">contrato publicado</a> (en portugués) para leer antes de pagar.','La travesía la hacen barqueros de Picinguaba, por turnos rotativos.'],'nombre y foto de quien atiende, y enlace a opiniones reales.']},
+cancelar:{pt:['E se eu precisar cancelar ou chover?',['<b>Até 18h do dia anterior:</b> reagenda ou recebe o sinal de volta. A regra da saída das 8h é diferente: confirme antes.','<b>Até 3h antes:</b> só reagendamento, exceto a saída das 8h.','<b>Chuva forte ou mar ruim:</b> reagenda ou recebe o sinal de volta.','Depois de reagendar, o sinal não é devolvido. O site também diz que não há devolução em cancelamentos com menos de 24h após feita a reserva.'],'regra da saída das 8h e como a regra das 24h se combina com a das 18h.'],
+en:['What if I cancel or the weather is bad?',['<b>Until 6pm the day before:</b> reschedule or get the deposit back. The 8am departure has a different rule: check first.','<b>Until 3h before:</b> reschedule only, except the 8am departure.','<b>Heavy rain or rough sea:</b> reschedule or get the deposit back.','After rescheduling, the deposit is not refunded. The website also says there is no refund for cancellations less than 24h after booking.'],'the 8am rule and how the 24h rule fits with the 6pm one.'],
+es:['¿Y si cancelo o hace mal tiempo?',['<b>Hasta las 18h del día anterior:</b> reprogramas o recuperas la seña. La salida de las 8h tiene otra regla: confirma antes.','<b>Hasta 3h antes:</b> solo reprogramación, salvo la salida de las 8h.','<b>Lluvia fuerte o mar agitado:</b> reprogramas o recuperas la seña.','Tras reprogramar, no se devuelve la seña. El sitio también dice que no hay devolución al cancelar con menos de 24h desde la reserva.'],'la regla de las 8h y cómo se combina la de 24h con la de 18h.']},
+reserva:{pt:['Preciso mesmo reservar?',['Não é obrigatório, mas a ilha recebe no máximo 177 pessoas ao mesmo tempo, somando todos os pontos de saída.','Sem reserva, você pode chegar e não conseguir vaga. Em época tranquila, muitas saídas só acontecem com o barco cheio.','A vaga só fica garantida depois que o pagamento é identificado.']],
+en:['Do I really need to book?',['It is not mandatory, but the island holds at most 177 people at a time, counting all departure points.','Without a booking you may arrive and find no spot. In quiet periods, many boats only leave when full.','Your spot is only guaranteed once the payment is identified.']],
+es:['¿Es necesario reservar?',['No es obligatorio, pero la isla recibe como máximo 177 personas a la vez, sumando todos los puntos de salida.','Sin reserva, puedes llegar y no encontrar lugar. En temporada tranquila, muchas salidas solo se hacen con el barco lleno.','El lugar solo queda garantizado al identificarse el pago.']]},
+chegar:{pt:['Como chegar e onde fica a saída?',['A saída é na Vila de Picinguaba, no norte de Ubatuba, a cerca de 42 km do Centro.','<a class="botao" href="'+MAPA+'" target="_blank" rel="noopener">Abrir Picinguaba no mapa</a>'],'ponto exato do Ponto Único, tempo de viagem e dicas de trânsito para fim de ano, Carnaval e feriados.'],
+en:['How do I get to the departure point?',['Boats leave from Vila de Picinguaba, in the north of Ubatuba, about 42 km from the centre.','<a class="botao" href="'+MAPA+'" target="_blank" rel="noopener">Open Picinguaba on the map</a>'],'exact check-in point, travel time and holiday traffic tips.'],
+es:['¿Cómo llegar y de dónde se sale?',['La salida es en Vila de Picinguaba, al norte de Ubatuba, a unos 42 km del centro.','<a class="botao" href="'+MAPA+'" target="_blank" rel="noopener">Abrir Picinguaba en el mapa</a>'],'punto exacto, tiempo de viaje y consejos de tráfico en feriados.']},
+estacionar:{pt:['Onde estaciono?',['Há opções na Vila de Picinguaba, de vagas gratuitas até R$ 40.','Quem reserva recebe da equipe a lista de opções.'],'endereços e preços atualizados de cada estacionamento.'],
+en:['Where can I park?',['There are options in Vila de Picinguaba, from free spots up to R$ 40.','Once you book, the team sends you the list.'],'current addresses and prices.'],
+es:['¿Dónde estaciono?',['Hay opciones en Vila de Picinguaba, desde gratis hasta R$ 40.','Quien reserva recibe la lista del equipo.'],'direcciones y precios actualizados.']},
+criancas:{pt:['É seguro levar crianças?',['A travessia informada dura de 10 a 15 minutos.','O contrato exige usar o equipamento de segurança, principalmente o colete salva-vidas.','Crianças até 2 anos são cortesia.'],'se há colete infantil, quais tamanhos e a orientação para bebês.'],
+en:['Is it safe for children?',['The listed crossing time is 10 to 15 minutes.','The contract requires safety equipment, mainly the life jacket.','Children up to 2 go free.'],'whether child life jackets are available, sizes, and advice for babies.'],
+es:['¿Es seguro llevar niños?',['La travesía indicada dura de 10 a 15 minutos.','El contrato exige usar el equipo de seguridad, sobre todo el chaleco salvavidas.','Los niños hasta 2 años no pagan.'],'si hay chaleco infantil, tallas y orientación para bebés.']},
+horarios:{pt:['Quais os horários? Posso passar o dia?',['Saídas às 8h, 11h e 14h, com 3 horas na ilha.','Para 6 horas, pagam-se dois turnos. Para o dia inteiro, três. É preciso contratar antes, conforme a disponibilidade.']],
+en:['What are the times? Can I stay all day?',['Departures at 8am, 11am and 2pm, with 3 hours on the island.','For 6 hours you pay two shifts; for the whole day, three. Book in advance, subject to availability.']],
+es:['¿Horarios? ¿Puedo pasar el día?',['Salidas a las 8h, 11h y 14h, con 3 horas en la isla.','Por 6 horas se pagan dos turnos; por todo el día, tres. Hay que contratarlo antes, según disponibilidad.']]},
+levar:{pt:['O que posso levar? Tem comida e banheiro?',['Pode levar comida e bebida. Traga o lixo de volta.','A ilha tem um quiosque, que funciona em alguns períodos do ano e onde ficam os únicos banheiros.','Pets não podem desembarcar, e não há hospedagem na ilha.']],
+en:['What can I bring? Food and toilets?',['You may bring food and drinks. Take your rubbish back.','There is one kiosk, open in some periods of the year, where the only toilets are.','Pets cannot land, and there is no accommodation on the island.']],
+es:['¿Qué puedo llevar? ¿Hay comida y baños?',['Puedes llevar comida y bebida. Trae tu basura de vuelta.','Hay un quiosco, abierto en algunos períodos del año, donde están los únicos baños.','No se permite desembarcar mascotas y no hay alojamiento en la isla.']]},
+estrangeiro:{pt:['Sou estrangeiro e não tenho Pix ou CPF',['O site informa pagamento com cartão de crédito por um link do PayPal, com as taxas repassadas.','No dia, o restante pode ser pago em dinheiro ou cartão.'],'quais documentos são aceitos, valor da taxa e o que fazer sem cartão de crédito.'],
+en:['I am not Brazilian and have no Pix or CPF',['The website says you can pay by credit card through a PayPal link; fees are passed on.','On the day, the rest can be paid in cash or by card.'],'accepted ID, fee amount, and what to do without a credit card.'],
+es:['Soy extranjero y no tengo Pix ni CPF',['El sitio informa pago con tarjeta de crédito por un enlace de PayPal; las tasas se trasladan al cliente.','Ese día, el resto se paga en efectivo o tarjeta.'],'documentos aceptados, valor de la tasa y qué hacer sin tarjeta de crédito.']}
+};
+// resumo visual: icone, e por idioma [titulo curto, blocos [icone,destaque,apoio]]
+const X={pt:{v:'Vídeo de 20s da equipe',vs:'Espaço para alguém da equipe responder isto olhando para a câmera.',mais:'Ver todos os detalhes'},en:{v:'20s video from the team',vs:'Space for someone from the team to answer this on camera.',mais:'See all details'},es:{v:'Video de 20s del equipo',vs:'Espacio para que alguien del equipo responda esto a cámara.',mais:'Ver todos los detalles'}};
+const V={
+pagamento:{i:'💰',pt:['Quanto pago',[['📲','R$ 20 agora','por pessoa, para reservar'],['🤝','O resto no dia','dinheiro ou cartão, sem Pix'],['🎟️','R$ 100/105','valor total por pessoa']]],en:['Prices',[['📲','R$ 20 now','per person, to book'],['🤝','The rest on the day','cash or card, no Pix'],['🎟️','R$ 100/105','total per person']]],es:['Precios',[['📲','R$ 20 ahora','por persona, para reservar'],['🤝','El resto ese día','efectivo o tarjeta, sin Pix'],['🎟️','R$ 100/105','total por persona']]]},
+confianca:{i:'🛡️',pt:['É seguro reservar?',[['🏢','Agência com CNPJ','40.927.222/0001-79'],['📄','Contrato aberto','leia antes de pagar'],['🚤','Barqueiros locais','de Picinguaba']]],en:['Is it safe to book?',[['🏢','Registered company','CNPJ 40.927.222/0001-79'],['📄','Open contract','read before paying'],['🚤','Local boatmen','from Picinguaba']]],es:['¿Es seguro reservar?',[['🏢','Agencia con CNPJ','40.927.222/0001-79'],['📄','Contrato abierto','léelo antes de pagar'],['🚤','Barqueros locales','de Picinguaba']]]},
+cancelar:{i:'🌧️',pt:['Chuva ou cancelar',[['🌊','Mar ruim?','reagenda ou recebe o sinal de volta'],['🕕','Até 18h da véspera','reagenda ou recebe o sinal de volta'],['⚠️','Tem exceções','saída das 8h, reserva recente ou já reagendada: confirme']]],en:['Weather or cancel',[['🌊','Rough sea?','reschedule or deposit back'],['🕕','Until 6pm the day before','reschedule or deposit back'],['⚠️','Exceptions apply','8am boat, recent or rescheduled bookings: check']]],es:['Lluvia o cancelar',[['🌊','¿Mal mar?','reprogramas o recuperas la seña'],['🕕','Hasta 18h del día anterior','reprogramas o recuperas la seña'],['⚠️','Hay excepciones','salida de 8h, reserva reciente o reprogramada: confirma']]]},
+reserva:{i:'🎟️',pt:['Preciso reservar?',[['👥','Só 177 pessoas','por vez na ilha'],['🚫','Sem reserva','você pode ficar sem vaga'],['✅','Vaga garantida','depois do pagamento identificado']]],en:['Need to book?',[['👥','Only 177 people','on the island at a time'],['🚫','No booking','you may find no spot'],['✅','Spot guaranteed','once payment is identified']]],es:['¿Debo reservar?',[['👥','Solo 177 personas','a la vez en la isla'],['🚫','Sin reserva','puedes quedarte sin lugar'],['✅','Lugar garantizado','al identificarse el pago']]]},
+chegar:{i:'📍',pt:['Como chegar',[['📍','Vila de Picinguaba','norte de Ubatuba'],['🚗','42 km do Centro','distância aproximada']]],en:['Getting there',[['📍','Vila de Picinguaba','north of Ubatuba'],['🚗','42 km from centre','approximate distance']]],es:['Cómo llegar',[['📍','Vila de Picinguaba','norte de Ubatuba'],['🚗','42 km del centro','distancia aproximada']]]},
+estacionar:{i:'🅿️',pt:['Estacionar',[['🅿️','Grátis até R$ 40','na Vila de Picinguaba'],['📲','Lista de vagas','enviada a quem reserva']]],en:['Parking',[['🅿️','Free to R$ 40','in Vila de Picinguaba'],['📲','List of car parks','sent when you book']]],es:['Estacionar',[['🅿️','Gratis hasta R$ 40','en Vila de Picinguaba'],['📲','Lista de lugares','se envía al reservar']]]},
+criancas:{i:'🧒',pt:['Crianças',[['⛵','10 a 15 min','de travessia'],['🦺','Colete','uso exigido no contrato'],['👶','Até 2 anos','não paga']]],en:['Children',[['⛵','10 to 15 min','crossing'],['🦺','Life jacket','required by contract'],['👶','Up to age 2','free']]],es:['Niños',[['⛵','10 a 15 min','de travesía'],['🦺','Chaleco','exigido por contrato'],['👶','Hasta 2 años','no paga']]]},
+horarios:{i:'🕗',pt:['Horários',[['🕗','8h · 11h · 14h','saídas'],['🏝️','3 horas','na ilha por turno'],['➕','Quer ficar mais?','paga 2 ou 3 turnos antes']]],en:['Times',[['🕗','8am · 11am · 2pm','departures'],['🏝️','3 hours','on the island per shift'],['➕','Stay longer?','pay for 2 or 3 shifts in advance']]],es:['Horarios',[['🕗','8h · 11h · 14h','salidas'],['🏝️','3 horas','en la isla por turno'],['➕','¿Quedarte más?','paga 2 o 3 turnos antes']]]},
+levar:{i:'🎒',pt:['O que levar',[['🧃','Comida e bebida','pode levar; traga o lixo'],['🚻','1 quiosque','com os únicos banheiros; abre em alguns períodos'],['🐾','Pets não','podem desembarcar']]],en:['What to bring',[['🧃','Food and drinks','allowed; take rubbish back'],['🚻','1 kiosk','only toilets; open some periods'],['🐾','No pets','cannot land']]],es:['Qué llevar',[['🧃','Comida y bebida','sí; trae tu basura'],['🚻','1 quiosco','únicos baños; abre en algunos períodos'],['🐾','Sin mascotas','no pueden desembarcar']]]},
+estrangeiro:{i:'🌎',pt:['Sou estrangeiro',[['💳','Cartão','por link do PayPal, com taxa'],['💵','O resto no dia','dinheiro ou cartão']]],en:['Not Brazilian?',[['💳','Credit card','PayPal link, fee added'],['💵','The rest on the day','cash or card']]],es:['Soy extranjero',[['💳','Tarjeta','enlace de PayPal, con tasa'],['💵','El resto ese día','efectivo o tarjeta']]]}
+};
+const $=i=>document.getElementById(i);
+function estado(){const [id,l]=location.hash.slice(1).split('/');return{id:id||'',l:U[l]?l:'pt'}}
+function link(id,l){return location.href.split('#')[0]+'#'+id+'/'+l}
+function tela(foco){
+  const {id,l}=estado(),t=U[l],m=$('m');
+  document.documentElement.lang={pt:'pt-BR',en:'en',es:'es'}[l];
+  $('aviso').textContent=t.aviso;
+  const eq=id==='equipe';
+  $('tit').textContent=eq?t.equipe:t.tit;$('sub').textContent=eq?t.eqsub:t.sub;
+  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  let q='';
+  if(Object.hasOwn(D,id)){
+    const [p,r,f]=D[id][l];q=p;
+    m.innerHTML=`<a class="volta" href="#/${l}">${t.volta}</a><article><h2>${V[id].i} ${V[id][l][0]}</h2><div class="vid"><i>▶</i><div><b>${X[l].v}</b>${X[l].vs}</div></div><div class="tl">${V[id][l][1].map(x=>`<div><span aria-hidden="true">${x[0]}</span><b>${x[1]}</b><small>${x[2]}</small></div>`).join('')}</div>${id==='chegar'?`<p>${r[1]}</p>`:''}<details><summary>${X[l].mais}</summary><ul>${r.filter(x=>!x.includes('class="botao"')).map(x=>`<li>${x}</li>`).join('')}</ul>${f?`<p class="falta"><b>${t.falta}</b>${f}</p>`:''}</details><p><a href="${SITE}" target="_blank" rel="noopener">${t.fonte}</a></p></article>`;
+  }else if(eq){
+    m.innerHTML=`<a class="volta" href="#/${l}">${t.volta}</a>`+Object.keys(D).map(k=>`<div class="eq"><b>${D[k][l][0]}</b><button class="botao" data-c="${k}">${t.copia}</button></div>`).join('');
+  }else{
+    m.innerHTML='<nav class="lista">'+Object.keys(D).map(k=>`<a href="#${k}/${l}"><span aria-hidden="true">${V[k].i}</span>${V[k][l][0]}</a>`).join('')+'</nav>';
+  }
+  $('pe').innerHTML=t.pe+` <a href="#equipe/${l}">${t.equipe}</a>`;
+  $('barra').hidden=eq;
+  $('wa').textContent=t.wa;$('wa').href='https://wa.me/'+FONE+'?text='+encodeURIComponent(t.oi+q);
+  if(foco){scrollTo(0,0);m.focus({preventScroll:true})}
+}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-l]'),c=e.target.closest('[data-c]'),{id,l}=estado();
+  if(b)location.hash=id+'/'+b.dataset.l;
+  if(c){const k=c.dataset.c,x=V[k][l][1].map(y=>y[0]+' '+y[1]+': '+y[2]).join('\n')+'\n'+link(k,l);
+    try{await navigator.clipboard.writeText(x);c.textContent=U[l].ok}catch(_){prompt('',x)}
+    setTimeout(()=>c.textContent=U[l].copia,1800)}
+});
+addEventListener('hashchange',()=>tela(true));tela(false);
+</script>
+</body>
+</html>
