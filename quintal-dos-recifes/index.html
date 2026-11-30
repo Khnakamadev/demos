@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Quintal dos Recifes | Espaço para eventos em Vila Velha</title>
+  <meta name="description" content="Espaço para eventos ao ar livre de frente para o mar, na Praia dos Recifes, em Vila Velha. Agende uma visita pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Quintal dos Recifes | Seu evento de frente para o mar">
+  <meta property="og:description" content="Prévia de demonstração do espaço para eventos na Praia dos Recifes, em Vila Velha.">
+  <meta property="og:image" content="https://khnakamadev.github.io/demos/quintal-dos-recifes/img/1.jpg">
+  <meta property="og:image:alt" content="Imagem ilustrativa de praia com restinga e mar ao fim da tarde">
+  <meta name="theme-color" content="#073B4C">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #073b4c;
+      --paper: #f0fbfc;
+      --peach: #ffab76;
+      --rule: #789aa3;
+      --gutter: 20px;
+      --notice: calc(48px + env(safe-area-inset-bottom, 0px));
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding: 16px 0 calc(var(--notice) + 16px); }
+
+    body {
+      margin: 0;
+      padding-bottom: var(--notice);
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1.125rem/1.5 "Source Sans 3", Arial, sans-serif;
+    }
+
+    h1, h2, h3, p, figure, blockquote { margin: 0; }
+    h1, h2, h3, .brand {
+      font-family: "DM Sans", Arial, sans-serif;
+      line-height: 1.08;
+      letter-spacing: -.04em;
+    }
+
+    h1 { font-size: clamp(2.55rem, 6.2vw, 5.6rem); }
+    h2 { font-size: clamp(2rem, 4.6vw, 3.75rem); }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+    img { display: block; width: 100%; height: auto; object-fit: cover; }
+    figcaption { padding-top: 8px; font-size: .875rem; }
+    address { font-style: normal; }
+
+    .wrap { width: min(1200px, calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+    .section { padding-block: 40px; }
+    .rule { border-top: 1px solid var(--rule); }
+
+    .eyebrow {
+      font-size: .875rem;
+      font-weight: 700;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .skip {
+      position: fixed;
+      z-index: 3;
+      top: 8px;
+      left: 20px;
+      padding: 12px 16px;
+      transform: translateY(-150%);
+      background: var(--paper);
+    }
+
+    .skip:focus { transform: none; }
+
+    .notice {
+      position: fixed;
+      z-index: 2;
+      inset: auto 0 0;
+      min-height: var(--notice);
+      display: grid;
+      place-items: center;
+      padding: 8px 20px calc(8px + env(safe-area-inset-bottom, 0px));
+      border-top: 1px solid var(--rule);
+      background: var(--paper);
+      font-size: .875rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      flex-wrap: wrap;
+      padding-block: 8px;
+    }
+
+    .brand { font-size: 1.125rem; font-weight: 700; text-decoration: none; }
+    .text-link, .brand { display: inline-flex; align-items: center; min-height: 44px; }
+    .hero { display: grid; }
+    .hero-copy { padding: 24px 0; }
+    .hero-copy h1 { margin-block: 8px 16px; max-width: 12ch; }
+    .hero-copy > p:not(.eyebrow) { max-width: 35ch; }
+    .hero-photo img { aspect-ratio: 3 / 2; }
+    .score { margin-top: 8px; font-size: .875rem; }
+
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 8px 16px;
+      border: 1px solid currentColor;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .button:hover { text-decoration: underline; }
+    .primary { background: var(--peach); color: var(--ink); }
+    .event-list { margin: 16px 0 0; padding: 0; list-style: none; }
+    .event-list li { padding-block: 8px; border-bottom: 1px solid var(--rule); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .gallery img { aspect-ratio: 4 / 5; }
+    .gallery .wide { grid-column: 1 / -1; aspect-ratio: 3 / 2; }
+    .gallery .lights { grid-column: 2; grid-row: 2; }
+    .gallery .children { grid-row: 3; }
+
+    .dark { background: var(--ink); color: var(--paper); }
+    .split { display: grid; gap: 24px; }
+    .reviews blockquote + blockquote { margin-top: 24px; }
+    .reviews blockquote > p { font-size: clamp(1.45rem, 3vw, 2.15rem); line-height: 1.2; }
+    .reviews footer { margin-top: 8px; font-size: 1rem; }
+    .reviews cite { font-style: normal; }
+
+    details { border-top: 1px solid var(--rule); }
+    details:last-child { border-bottom: 1px solid var(--rule); }
+    summary { min-height: 48px; padding-block: 12px; cursor: pointer; font-weight: 700; }
+    details p { padding-bottom: 16px; }
+    .location address { margin-top: 16px; }
+    .visit p { margin-top: 16px; }
+    .site-footer p { margin-top: 8px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
+    .footer-note { font-size: .875rem; }
+
+    @keyframes enter {
+      from { opacity: .8; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .hero-copy { animation: enter .35s ease-out both; }
+    }
+
+    @media (min-width: 48rem) {
+      :root { --gutter: 40px; }
+      .section { padding-block: 72px; }
+      .masthead { padding-block: 16px; }
+      .hero { grid-template-columns: minmax(0, .95fr) minmax(0, 1.15fr); align-items: center; gap: 40px; }
+      .hero-copy { padding-block: 40px; }
+      .hero-photo img { aspect-ratio: 3 / 2; }
+      .split { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 40px; }
+      .event-list { margin: 0; }
+      .gallery { grid-template-columns: 1fr .7fr .7fr; gap: 16px; align-items: stretch; }
+      .gallery .wide { grid-column: 1; grid-row: 1; aspect-ratio: auto; height: 100%; }
+      .gallery .lights { grid-column: 3; grid-row: 1 / span 2; height: 100%; }
+      .gallery .children { grid-column: 1 / span 2; grid-row: 2; aspect-ratio: 2 / 1; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <div class="notice">Prévia de demonstração — não oficial</div>
+
+  <header class="wrap masthead">
+    <a class="brand" href="#conteudo">Quintal dos Recifes</a>
+    <a class="text-link" href="#localizacao">Como chegar</a>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="titulo">
+      <div class="hero-copy">
+        <p class="eyebrow">Praia dos Recifes, Vila Velha</p>
+        <h1 id="titulo">Seu evento de frente para o mar</h1>
+        <p>Espaço ao ar livre para casamentos, festas e encontros de empresa.</p>
+        <div class="actions">
+          <a class="button primary" data-visit href="https://wa.me/5527992791228?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20visita%20ao%20Quintal%20dos%20Recifes." target="_blank" rel="noopener">Agendar visita</a>
+          <a class="button" href="#galeria">Ver fotos</a>
+        </div>
+        <p class="score">
+          <strong>5,0 em 36 avaliações</strong><br>
+          <a class="text-link" href="https://vilavelhaguialocal.com.br/praia-dos-recifes/quintal-dos-recifes-espaco-de-festas" target="_blank" rel="noopener">Vila Velha Guia Local</a><br>
+          Consulta em 29/11/2026.
+        </p>
+      </div>
+      <figure class="hero-photo">
+        <img src="img/1.jpg" width="1200" height="800" alt="Praia com vegetação de restinga e mar ao fim da tarde" fetchpriority="high">
+        <figcaption>Imagem ilustrativa</figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap section split rule" aria-labelledby="eventos">
+      <h2 id="eventos">Tipos de evento</h2>
+      <ul class="event-list">
+        <li>Casamentos</li>
+        <li>Aniversários e festas infantis</li>
+        <li>Eventos corporativos e confraternizações</li>
+      </ul>
+    </section>
+
+    <section class="wrap section rule" id="galeria" aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">Celebrações ao ar livre</h2>
+      <figure>
+        <div class="gallery">
+          <img class="wide" src="img/3.jpg" width="1200" height="800" loading="lazy" alt="Mesa posta ao ar livre com louça e folhagens tropicais">
+          <img src="img/2.jpg" width="800" height="1200" loading="lazy" alt="Flores e cadeiras de cerimônia com o mar desfocado ao fundo">
+          <img class="lights" src="img/4.jpg" width="800" height="1200" loading="lazy" alt="Cordão de luzes quentes entre coqueiros ao anoitecer">
+          <img class="wide children" src="img/5.jpg" width="1200" height="800" loading="lazy" alt="Balões em tons naturais sobre o gramado em uma festa infantil">
+        </div>
+        <figcaption>Imagem ilustrativa em todas as fotos da galeria.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section dark" aria-labelledby="avaliacoes">
+      <div class="wrap split">
+        <h2 id="avaliacoes">O que dizem sobre o espaço</h2>
+        <div class="reviews">
+          <blockquote>
+            <p>“Espaço incrível à beira-mar!”</p>
+            <footer>Patrícia C. B. Nolasco<br><cite><a class="text-link" href="https://vilavelhaguialocal.com.br/praia-dos-recifes/quintal-dos-recifes-espaco-de-festas#avaliacoes" target="_blank" rel="noopener">Vila Velha Guia Local</a></cite></footer>
+          </blockquote>
+          <blockquote>
+            <p>“Espaço maravilhoso e aconchegante.”</p>
+            <footer>Shirley Fidalgo Horbelt Fidalgo<br><cite><a class="text-link" href="https://vilavelhaguialocal.com.br/praia-dos-recifes/quintal-dos-recifes-espaco-de-festas#avaliacoes" target="_blank" rel="noopener">Vila Velha Guia Local</a></cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section split" aria-labelledby="duvidas">
+      <h2 id="duvidas">Antes de reservar</h2>
+      <div>
+        <details open>
+          <summary>Quantas pessoas cabem sentadas?</summary>
+          <p><strong>A confirmar com o espaço.</strong> Pergunte a lotação para a montagem que você tem em mente.</p>
+        </details>
+        <details open>
+          <summary>O que acontece se chover?</summary>
+          <p><strong>A confirmar com o espaço.</strong> Pergunte sobre a estrutura coberta e o plano de chuva.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap section split rule" id="localizacao" aria-label="Localização e agendamento">
+      <div class="location">
+        <h2>Como chegar</h2>
+        <address>Av. Monazítica, 25<br>Praia dos Recifes, Vila Velha</address>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20Monaz%C3%ADtica%2C%2025%2C%20Praia%20dos%20Recifes%2C%20Vila%20Velha" target="_blank" rel="noopener">Ver rota no Google Maps</a>
+      </div>
+      <div class="visit">
+        <h2>Visite o Quintal</h2>
+        <p>Combine a visita pelo WhatsApp.</p>
+        <div class="actions">
+          <a class="button primary" data-visit href="https://wa.me/5527992791228?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20visita%20ao%20Quintal%20dos%20Recifes." target="_blank" rel="noopener">Agendar visita</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dark site-footer">
+    <div class="wrap section">
+      <p class="brand">Quintal dos Recifes</p>
+      <address>Av. Monazítica, 25, Praia dos Recifes, Vila Velha</address>
+      <div class="footer-links">
+        <a class="text-link" href="https://wa.me/5527992791228?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20uma%20visita%20ao%20Quintal%20dos%20Recifes." target="_blank" rel="noopener">WhatsApp (27) 99279-1228</a>
+        <a class="text-link" href="https://www.instagram.com/quintaldosrecifes/" target="_blank" rel="noopener">Instagram @quintaldosrecifes</a>
+      </div>
+      <p class="footer-note">Prévia não oficial, feita para apresentação.</p>
+    </div>
+  </footer>
+
+  <script>
+    const notice = document.querySelector('.notice');
+
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(() => {
+        const height = Math.ceil(notice.getBoundingClientRect().height);
+        document.documentElement.style.setProperty('--notice', `${height}px`);
+      });
+
+      observer.observe(notice);
+    }
+  </script>
+</body>
+</html>
